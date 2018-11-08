@@ -3,11 +3,11 @@
 * **private final String PUBLISHER** - издатель
 ***
 * **private WebElement accompanyingDocumentsButton** - блок "Супровідні документи"
-* **private List<WebElement> addDocumentButton** - кнопка "Додати"
-* **private List<WebElement> documentTypeList** - список "Тип документа"
+* **private List`<WebElement>` addDocumentButton** - кнопка "Додати"
+* **private List`<WebElement>` documentTypeList** - список "Тип документа"
 * **private WebElement certificateOfDABIlistItem** - элемент списка "Тип документа" "сертифікат ДАБІ"
-* **private List<WebElement> numberField** - поле "Номер"
-* **private List<WebElement> publisherField** - поле "Видавник"
+* **private List`<WebElement>` numberField** - поле "Номер"
+* **private List`<WebElement>` publisherField** - поле "Видавник"
 ***
 # Методы
 * **public void pressAccompanyingDocumentsButton()** - нажать на блок "Супровідні документи"
