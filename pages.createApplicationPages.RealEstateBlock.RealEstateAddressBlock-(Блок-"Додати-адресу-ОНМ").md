@@ -1,15 +1,15 @@
 # Поля
-* **private WebElement cityField;** - поле "Населений пункт"
-* **private WebElement cityNameListItem;** - элемент списка "Населений пункт" "м.Київ"
-* **private WebElement streetField;** - поле "Вулиця"
-* **private WebElement streetName;** - элемент списка "Вулиця" "Антоновича"
-* **private WebElement buildingTypeList;** - поле "Тип"
-* **private WebElement buildingListItem;** - элемент списка "Тип" "будинок"
-* **private WebElement buildingNumber;** - поле "№" (дома)
-* **private WebElement apartmentTypeField;** - поле "Тип номера"
-* **private WebElement apartmentTypeItem;** - элемент списка "Тип номера" "квартира"
-* **private WebElement apartmentNumber;** - поле "№" (квартира)
-* **private WebElement okButton;** - кнопка "ОК"
+* **private WebElement cityField** - поле "Населений пункт"
+* **private WebElement cityNameListItem** - элемент списка "Населений пункт" "м.Київ"
+* **private WebElement streetField** - поле "Вулиця"
+* **private WebElement streetName** - элемент списка "Вулиця" "Антоновича"
+* **private WebElement buildingTypeList** - поле "Тип"
+* **private WebElement buildingListItem** - элемент списка "Тип" "будинок"
+* **private WebElement buildingNumber** - поле "№" (дома)
+* **private WebElement apartmentTypeField** - поле "Тип номера"
+* **private WebElement apartmentTypeIte;** - элемент списка "Тип номера" "квартира"
+* **private WebElement apartmentNumber** - поле "№" (квартира)
+* **private WebElement okButton** - кнопка "ОК"
 ***
 # Методы
 * **public void typeCityName(String city)** - ввести название города в поле "Населений пункт"
